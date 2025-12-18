@@ -1,0 +1,45 @@
+.overlay {
+  background-color: rgba(0, 0, 0, 0.75);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.modal {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 90%;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-sizing: border-box;
+  outline: none;
+}
+
+.modal img {
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+  border-radius: 10px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.info {
+  font-size: 14px;
+  color: #333;
+  overflow-y: auto;
+}
+
+.info p {
+  margin: 5px 0;
+}
